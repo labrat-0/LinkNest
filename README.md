@@ -1,3 +1,13 @@
+<div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/LinkNest/main/.github/ratlabs-banner.svg" alt="RatLabs · LinkNest" width="100%"></a>
+
+![javascript](https://img.shields.io/badge/javascript-extension-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=javascript&logoColor=39d353)
+![formats](https://img.shields.io/badge/formats-md_%C2%B7_bbcode_%C2%B7_html-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
 # 🐀 LinkNest
 
 <div align="center">
@@ -12,7 +22,7 @@
 
 
 🧪 **Experimental/Edgy:**  
-Turn chaos into clean code. Generate, format, and copy your links in **Markdown**, **HTML**, and **BBCode** — instantly.  
+Turn chaos into clean code. Generate, format, and copy your links in **Markdown**, **HTML**, and **BBCode**: instantly.  
                                       **Lightweight. No bloat.**
 
 [![Watch the video](https://raw.githubusercontent.com/labrat-0/LinkNest/main/LinkNest/LinkNest_Main.png)](https://www.youtube.com/shorts/Toxu3NTwdNk)
@@ -24,7 +34,7 @@ Check out our full **Privacy Policy** here 👉 [📄 privacy-policy.md](https:/
 📌 TL;DR:
 - 🚫 We don’t collect your personal data.
 - ✅ Everything runs locally unless otherwise stated.
-- 🔐 Your info stays yours — period.
+- 🔐 Your info stays yours, period.
 
 Got questions? Let’s chat! 💬
 
@@ -85,4 +95,14 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 <div align="center">
   <sub>Built with ❤️ by <a href="https://github.com/labrat-0">@labrat-0</a></sub>
-</div> 
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/LinkNest/main/.github/ratlabs-footer.svg" alt="Some things are rushing into existence, others out of it. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
