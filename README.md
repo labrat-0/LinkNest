@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/LinkNest/main/.github/ratlabs-banner.svg?v=202611281514" alt="RatLabs · LinkNest" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/LinkNest/main/.github/ratlabs-banner.svg?v=202611290837" alt="RatLabs · LinkNest" width="100%"></a>
 
 ![javascript](https://img.shields.io/badge/javascript-extension-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=javascript&logoColor=7aa2f7)
 ![formats](https://img.shields.io/badge/formats-md_%C2%B7_bbcode_%C2%B7_html-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
@@ -101,7 +101,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/LinkNest/main/.github/ratlabs-footer.svg?v=202611281514" alt="Some things are rushing into existence, others out of it. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/LinkNest/main/.github/ratlabs-footer.svg?v=202611290837" alt="Some things are rushing into existence, others out of it. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
